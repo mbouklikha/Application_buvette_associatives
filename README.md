@@ -10,7 +10,7 @@ Ce projet met en pratique l’utilisation de PHP, SQL, MySQL, HTML/CSS et l’or
 
 ## Ce que j’ai appris
 - Conception d’une base de données (schéma relationnel)  
-- Développement CRUD avec PHP/MySQL  
+- Développement PHP/MySQL  
 - Séparation des couches (modèle, vue, contrôleur)  
 - Gestion des données et logique métier  
 - Travail en équipe et organisation de projet  
