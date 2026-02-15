@@ -19,8 +19,7 @@ Ce projet met en pratique l’utilisation de PHP, SQL, MySQL, HTML/CSS et l’or
 
 ## Aperçu de l’application
 
-
-<img width="800" alt="connexion" src="https://github.com/user-attachments/assets/fc6cf54b-96ed-49b7-a482-031ddd74008e" />
+<img width="1920" height="1080" alt="Capture d’écran (3)" src="https://github.com/user-attachments/assets/7bb2ab27-508a-4640-a92e-4dbc27197582" />
 <img width="1919" height="946" alt="client" src="https://github.com/user-attachments/assets/b1b3e7df-ac81-4aa7-9ac0-6587795198a4" />
 <img width="1919" height="943" alt="solde" src="https://github.com/user-attachments/assets/689623d7-89a5-4150-9e37-94e8de116dce" />
 <img width="1914" height="945" alt="panier" src="https://github.com/user-attachments/assets/4728701e-c67b-4b06-a638-0283f5f1592c" />
@@ -31,6 +30,3 @@ Ce projet met en pratique l’utilisation de PHP, SQL, MySQL, HTML/CSS et l’or
 
 
 
-
-
-<img width="1920" height="1080" alt="connexion" src="https://github.com/user-attachments/assets/fc6cf54b-96ed-49b7-a482-031ddd74008e" />
